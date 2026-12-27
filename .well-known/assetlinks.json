@@ -1,0 +1,8 @@
+[{
+      "relation": ["delegate_permission/common.handle_all_urls"],
+      "target": {
+        "namespace": "android_app",
+        "package_name": "io.github.sidhikkumbhar478_ctrl.ultimateerp",
+        "sha256_cert_fingerprints": ["F8:4F:2F:4A:D0:E3:C2:83:D9:23:83:87:E4:48:2E:33:7E:B1:72:16:CD:6B:94:DF:42:0E:5E:AB:CD:4F:6E:1B"]
+      }
+    }]
